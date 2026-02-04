@@ -1,0 +1,42 @@
+{
+    "rooms": [
+        {
+            "room_id": "R101",
+            "room_type": "Single",
+            "price": 80.0,
+            "is_available": true
+        },
+        {
+            "room_id": "R102",
+            "room_type": "Double",
+            "price": 120.0,
+            "is_available": true
+        },
+        {
+            "room_id": "67",
+            "room_type": "Double",
+            "price": 120.0,
+            "is_available": false
+        },
+        {
+            "room_id": "34",
+            "room_type": "single",
+            "price": 80.0,
+            "is_available": true
+        }
+    ],
+    "guests": [
+        {
+            "username": "guest1",
+            "password": "guest123",
+            "user_id": "G001"
+        }
+    ],
+    "admins": [
+        {
+            "username": "admin",
+            "password": "admin123",
+            "user_id": "A001"
+        }
+    ]
+}
